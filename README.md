@@ -2,6 +2,20 @@
 
 > **Know It. Sort It. Sustain It.**
 
+--------------------------------------------------------------------
+## 🌐 Live Demo
+
+SmartSort is deployed and publicly accessible.
+
+### 🚀 Primary Deployment
+**Vercel:** https://smartsort-01.vercel.app
+
+### Alternative Deployment
+**GitHub Pages:** https://ramitha7.github.io/SmartSort/
+
+----------------------------------------------------------------------
+Explore SmartSort and discover the correct waste
+category for everyday household items.
 SmartSort is a front-end waste-segregation web application created for a
 **micro-hackathon based on SDG 11: Sustainable Cities & Communities**.
 It helps users identify where everyday waste belongs by searching for an
